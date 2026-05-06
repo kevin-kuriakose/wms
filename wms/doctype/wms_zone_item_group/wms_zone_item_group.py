@@ -1,5 +1,4 @@
-import frappe
 from frappe.model.document import Document
 
-class WmsZoneItemGroup(Document):
+class WMSZoneItemGroup(Document):
     pass
